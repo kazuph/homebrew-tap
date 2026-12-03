@@ -1,28 +1,28 @@
 class Ikesu < Formula
   desc "Terminal workspace manager for coding agents"
   homepage "https://github.com/kazuph/ikesu"
-  version "0.4.231"
+  version "0.4.232"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.231/ikesu-darwin-arm64"
-      sha256 "a92faee8cd9b80e3ef9e4107f7e98b59332cccceccf0e32ac21ebb038487919e"
+      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.232/ikesu-darwin-arm64"
+      sha256 "85f9326d613bac14daab8c7c41a766df015a123b62d5dc88b59bd17ed3d605c3"
     end
     on_intel do
-      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.231/ikesu-darwin-amd64"
-      sha256 "bc09088a474c37421fc492e113325071f95d63a0e038373382848393f43fd8f0"
+      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.232/ikesu-darwin-amd64"
+      sha256 "b5e8d49f9c2b67e02786d3517e1fa559951339e081bc012fbaf7c917695b5536"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.231/ikesu-linux-arm64"
-      sha256 "583abf2ae8fa8eb9e82be5747be79957274277692f4fd4435b305be65123c7e8"
+      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.232/ikesu-linux-arm64"
+      sha256 "0415d4da8f527c211ddd8a97514c411c4ceaacb9c9181feb837f7bda12c49f4b"
     end
     on_intel do
-      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.231/ikesu-linux-amd64"
-      sha256 "9feb737c115f66d3f1133782dbe2df8a82f800600eb43cb710bce95333a3f4d5"
+      url "https://github.com/kazuph/ikesu/releases/download/ikesu-v0.4.232/ikesu-linux-amd64"
+      sha256 "1e5a0302d0ca08a55f7f20ce8a3dd5798db92e5b28590cc2f01e32f3c16bd3d4"
     end
   end
 
